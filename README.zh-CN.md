@@ -2,9 +2,9 @@
 
 # ClipJoy Video Downloader - 视频下载助手
 
-[English](README.md) · **简体中文** · [Chrome 应用商店](https://chromewebstore.google.com/detail/clipjoy-video-downloader/okidkcemddcbidkpdkbngicilojckkjh) · [下载 v3.0.2](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.2/ClipJoy-3.0.2.zip) · [版本记录](CHANGELOG.md)
+[English](README.md) · **简体中文** · [Chrome 应用商店](https://chromewebstore.google.com/detail/clipjoy-video-downloader/okidkcemddcbidkpdkbngicilojckkjh) · [下载 v3.0.3](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.3/ClipJoy-3.0.3.zip) · [版本记录](CHANGELOG.md)
 
-免费下载网页视频，支持 Amazon 美国站、Temu、TikTok、Instagram、X（Twitter）。打开网页即可识别视频，也可以一次粘贴最多 **10 条链接**，批量提取后下载。
+免费下载网页视频，支持 Amazon 美国站、Temu、TikTok、Instagram、X（Twitter）。v3.0.3 还可在更多公开 HTTPS 页面识别 MP4 和兼容的未加密 HLS 点播视频。你可以在当前页下载，也可以一次粘贴最多 **10 条链接**，批量提取后下载。
 
 ## 免费下载视频，轻松保存每一份精彩
 
@@ -13,11 +13,11 @@
 **🎁 免费使用，无下载次数限制**
 
 - 不限制每日下载次数，高清下载无需付费解锁，没有隐藏收费。
-- v3.0.2 每个视频最大支持 512 MiB。可用画质、格式和下载结果取决于网站及视频源。
+- v3.0.3 每个视频最大支持 512 MiB。可用画质、格式和下载结果取决于网站及视频源。
 
 **🌐 支持多个热门网站**
 
-Amazon（亚马逊美国站）、Temu、TikTok、Instagram 和 X（Twitter）。
+Amazon（亚马逊美国站）、Temu、TikTok、Instagram 和 X（Twitter）。新版改进了独立 fMP4 音视频轨道合并和慢速下载处理。通用网页识别效果取决于网站，不支持 YouTube、直播或受 DRM 保护的内容。
 
 **⚡ 两种方式，轻松下载**
 
@@ -47,11 +47,12 @@ Amazon（亚马逊美国站）、Temu、TikTok、Instagram 和 X（Twitter）。
 
 ### 手动安装和升级
 
-1. 在[版本发布页](https://github.com/ClipJoy001/ClipJoy/releases/tag/v3.0.2)下载 [ClipJoy-3.0.2.zip](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.2/ClipJoy-3.0.2.zip)。GitHub 自动生成的 **Source code** 压缩包只包含说明和品牌图片。商店版本与 GitHub 版本可能不同。
+1. 在[版本发布页](https://github.com/ClipJoy001/ClipJoy/releases/tag/v3.0.3)下载 [ClipJoy-3.0.3.zip](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.3/ClipJoy-3.0.3.zip)。GitHub 自动生成的 **Source code** 压缩包只包含说明和品牌图片。商店版本与 GitHub 版本可能不同。
 2. 将 ZIP 解压到长期保留的文件夹。若已经安装其他版本，请先停用，避免重复识别。
 3. 在对应浏览器地址栏输入 `chrome://extensions`、`edge://extensions`、`brave://extensions`、`vivaldi://extensions` 或 `opera://extensions`。
 4. 开启「开发者模式」。如果页面提供「加载已解压的扩展程序」，点击后选择直接包含 `manifest.json` 的文件夹。安装后请保留该目录。
 5. 手动升级时，将新版安装包解压后替换原目录中的文件，在扩展管理页点击 ClipJoy 卡片上的「重新加载」。
+6. 确认扩展卡片显示 **3.0.3**，刷新视频页面并播放视频。若提示授权，核对媒体域名后点击「允许访问视频源」。弹窗关闭后可重新打开。
 
 ## 🔒 尊重隐私，安心使用
 

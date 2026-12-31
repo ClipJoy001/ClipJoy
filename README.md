@@ -2,9 +2,11 @@
 
 # ClipJoy Video Downloader
 
-**English** · [简体中文](README.zh-CN.md) · [Chrome Web Store](https://chromewebstore.google.com/detail/clipjoy-video-downloader/okidkcemddcbidkpdkbngicilojckkjh) · [Download v3.0.2](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.2/ClipJoy-3.0.2.zip) · [Release notes](CHANGELOG.md)
+**English** · [简体中文](README.zh-CN.md) · [Chrome Web Store](https://chromewebstore.google.com/detail/clipjoy-video-downloader/okidkcemddcbidkpdkbngicilojckkjh) · [Download v3.0.3](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.3/ClipJoy-3.0.3.zip) · [Release notes](CHANGELOG.md)
 
-Save videos from the page you're watching or paste up to **10 links** at once. ClipJoy is a free desktop Chrome extension for Amazon US, Temu, TikTok, Instagram and X (Twitter).
+Save videos from the page you're watching or paste up to **10 links** at once. ClipJoy is a free desktop Chrome extension for Amazon US, Temu, TikTok, Instagram and X (Twitter). It can now also detect MP4 and compatible unencrypted HLS videos on other public HTTPS pages.
+
+**New in v3.0.3** — Improved merging of separate fMP4 audio and video tracks and handling of slow downloads. Detection depends on the site. YouTube, live streams and DRM-protected media are excluded.
 
 ## Save a video
 
@@ -13,7 +15,7 @@ Save videos from the page you're watching or paste up to **10 links** at once. C
 
 ClipJoy removes duplicate links, processes up to three at a time and shows the reason for each failed extraction. The highest detected quality is selected by default. Choose a lower resolution to save space. You can close the popup once a download starts. Keep the browser running until it finishes.
 
-**Free to use** — No daily quota, HD paywall or hidden fees. Version 3.0.2 supports up to 512 MiB per video. Availability, resolution and format depend on the source.
+**Free to use** — No daily quota, HD paywall or hidden fees. Version 3.0.3 supports up to 512 MiB per video. Availability, resolution and format depend on the source.
 
 ## Install on desktop
 
@@ -32,11 +34,12 @@ Desktop Chrome is the tested browser. Other Chromium browsers may lack required 
 
 ### Manual installation and updates
 
-1. Download [ClipJoy-3.0.2.zip](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.2/ClipJoy-3.0.2.zip) from [Releases](https://github.com/ClipJoy001/ClipJoy/releases/tag/v3.0.2). The **Source code** archives contain only documentation and branding. The store version may differ.
+1. Download [ClipJoy-3.0.3.zip](https://github.com/ClipJoy001/ClipJoy/releases/download/v3.0.3/ClipJoy-3.0.3.zip) from [Releases](https://github.com/ClipJoy001/ClipJoy/releases/tag/v3.0.3). The **Source code** archives contain only documentation and branding. The store version may differ.
 2. Extract the ZIP into a permanent folder. Disable any other installed copy of ClipJoy to avoid duplicate results.
 3. Open `chrome://extensions`, `edge://extensions`, `brave://extensions`, `vivaldi://extensions` or `opera://extensions` in the corresponding browser.
 4. Enable **Developer mode** and select **Load unpacked** if available. Choose the folder directly containing `manifest.json`. Keep that folder in place.
 5. For manual updates, replace the contents of the same folder with the new package and click **Reload** on the extension card.
+6. Check that the extension card shows **3.0.3**. Refresh the video page and start playback. If prompted, review the media domain before choosing **Allow media access**. Reopen ClipJoy if the popup closes.
 
 ## Privacy and support
 
